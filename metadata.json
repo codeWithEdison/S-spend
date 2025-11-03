@@ -1,0 +1,7 @@
+{
+  "name": "Copy of S-Spend (Smart Spend)",
+  "description": "An intelligent personal finance tracker that helps you record, visualize, and analyze your money automatically with the power of AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
